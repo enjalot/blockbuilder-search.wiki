@@ -1,6 +1,6 @@
 deploy blockbuilder-search changes on a blockbuilder server
 
-ssh into your blockbuilder server
+ssh into your blockbuilder-frontend server
 
 ```bash
 cd blockbuilder/node_modules/blockbuilder-search/public
